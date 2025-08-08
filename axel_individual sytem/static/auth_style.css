@@ -1,0 +1,53 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f2f2f2;
+}
+
+.split-container {
+    display: flex;
+    height: 100vh;
+}
+
+.split-left {
+    flex: 1;
+    background: linear-gradient(to bottom right, #1e3c72, #2a5298);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 30px;
+    text-align: center;
+}
+
+.split-left h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.split-right {
+    flex: 1;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-form {
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.1);
+}
+
+.card-form input,
+.card-form textarea {
+    border-radius: 6px;
+}
+
+.card-form .btn {
+    border-radius: 8px;
+}
